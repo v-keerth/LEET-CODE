@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/v-keerth/LEET-CODE/tree/master/0095-unique-binary-search-trees-ii) |
 | [0096-unique-binary-search-trees](https://github.com/v-keerth/LEET-CODE/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/v-keerth/LEET-CODE/tree/master/0097-interleaving-string) |
+| [0115-distinct-subsequences](https://github.com/v-keerth/LEET-CODE/tree/master/0115-distinct-subsequences) |
 ## Backtracking
 |  |
 | ------- |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0097-interleaving-string](https://github.com/v-keerth/LEET-CODE/tree/master/0097-interleaving-string) |
+| [0115-distinct-subsequences](https://github.com/v-keerth/LEET-CODE/tree/master/0115-distinct-subsequences) |
 ## Breadth-First Search
 |  |
 | ------- |
